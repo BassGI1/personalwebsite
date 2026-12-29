@@ -30,7 +30,7 @@ University.txt`,
 	whoami: "Bassam El-Naggar",
 	"cat README.md": `Bassam El-Naggar - Personal Website V2.0
 
-Created and written by Bassam El-Naggar using React.
+Created and written by Bassam El-Naggar using React using **NO AI ASSISTANCE**.
 Source code found at https://github.com/BassGI1/personalwebsite.
 Contact me at basmaym148@gmail.com.`,
 	"vim README.md": `Bassam El-Naggar - Personal Website V2.0

@@ -1,9 +1,20 @@
 import Babylist from "../assets/companyLogos/babylist.png"
 import theScore from "../assets/companyLogos/theScore.png"
 import Pexhouse from "../assets/companyLogos/pexhouse.png"
+import Feathery from "../assets/companyLogos/feathery.png"
 import GrantMatch from "../assets/companyLogos/grantmatch.png"
 
 const ResumeData = [
+	[
+		"Feathery",
+		Feathery,
+		"Software Engineer",
+		"October 2026",
+		"Current",
+		"Toronto, Ontario, Canada",
+		"Toronto,Ontario,Canada",
+		[],
+	],
 	[
 		"Babylist",
 		Babylist,

@@ -180,6 +180,10 @@
 	font-size: 1rem;
 }
 
+.textfile-background-div-smaller-text {
+	font-size: 4px;
+}
+
 .textfile-close {
 	height: 3rem;
 	width: calc(100% - 1rem);
